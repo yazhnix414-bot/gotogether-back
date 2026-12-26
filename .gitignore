@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+application-local.properties
+target/
+build/
+.gradle/
+.idea/
+*.iml
